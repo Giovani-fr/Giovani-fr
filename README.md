@@ -30,7 +30,7 @@ Os códigos são privados. Cada projeto terá um estudo de caso em texto.
 | Precificador | SaaS de organização financeira para criadores de cursos, integrando plataformas de venda por API; testes e CI | Em pausa |
 | Comparador de preços de encartes | Foto do encarte, extração com IA de visão (Claude) e normalização de produtos | Em andamento |
 | `doc-extract` | Extração estruturada de documentos com LLM, validações, pipeline (Prefect) e API (FastAPI) | Em construção |
-| `rag-estudo` | Perguntas e respostas sobre documentos com embeddings e busca vetorial | Em construção |
+| `rag-estudo` | Perguntas e respostas sobre documentos com embeddings e busca vetorial | Planejado |
 
 ## No que trabalho
 - **Uso no dia a dia:** Python, Flask, FastAPI, PostgreSQL, MySQL, SQLite, APIs REST, webhooks, pytest, ruff, Docker, Git, GitHub Actions, Redis, Google Cloud Run
